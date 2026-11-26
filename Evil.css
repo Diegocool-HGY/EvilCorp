@@ -1,0 +1,16 @@
+
+Body {
+    background-color: #000000;
+    color: #FFFFFF;
+    
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+#Topannons img {
+    width: 100%;
+    height: 1111px  ;
+    object-fit: fill;
+  
+}
