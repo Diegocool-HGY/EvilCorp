@@ -1,0 +1,40 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #1a1a1a;
+    
+}
+#topikoner {
+    background-color: #1cc821;
+    display: flex;
+    height: 100px;
+    justify-content: space-between;
+
+}
+#Annons {
+    
+    display: flex;
+    height: 1000px;
+    justify-content: space-between;
+    border-bottom: 5px solid #1cc821;
+}
+#Annons img {
+   width: 1000px;
+    display: block;
+    height: 900px;
+    justify-content: space-between;
+}
+#Förstatext {
+    color: #ffffff;
+    font-size: 50px;
+    margin: 20px;
+    padding: 30px;
+    font-weight: 700;
+}
+#Andratext {
+    color: #ffffff;
+    font-size: 40px;
+    margin: 20px;
+    padding: 30px;
+    font-weight: 600;
+}
