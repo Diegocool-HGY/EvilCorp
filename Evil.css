@@ -1,7 +1,7 @@
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    background-color: #1a1a1a;
+    background-color: #000000;
     
 }
 #topikoner {
@@ -37,4 +37,12 @@ body {
     margin: 20px;
     padding: 30px;
     font-weight: 600;
+}
+#Logging {
+background-color: #1fb624;
+border: 1px solid #020202;
+cursor: pointer;
+height: 100px;
+padding: 16px;
+
 }
