@@ -1,7 +1,7 @@
 const form = document.getElementById("form");
 
 form.addEventListener("submit", function (event) {
-  //Ser till att hemsidan inte uppdateras
+  
   event.preventDefault();
 
   const name = document.getElementById("username").value;
