@@ -11,7 +11,7 @@ form.addEventListener("submit", function (event) {
   console.log(password);
 
   if(name == "test" && password == "hej123"){
-    window.location.href = "inloggad.html?namn=" + encodeURIComponent(name);
+    window.location.href = "HES.html?namn=" + encodeURIComponent(name);
   }
   else{
     alert("Fel användarnamn eller lösenord");
