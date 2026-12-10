@@ -36,7 +36,7 @@ Batman.addEventListener("click", function () {
               console.log("Batman-timer körs!");
             attbetalajs += 15*Batmanindex;
             update();
-        }, 6000);
+        }, 60000);
     }
 
 }
@@ -51,7 +51,7 @@ Common.addEventListener("click", function () {
         commontimmer = true;
         setInterval(function () {
             attbetalajs += 8*Commonindex;
-      update() }, 6000);
+      update() }, 60000);
     }
 
 }
@@ -66,7 +66,7 @@ Support.addEventListener("click", function () {
         supporttimmer = true;
         setInterval(function () {
             attbetalajs += 10*Supportindex;
-       update() }, 6000);}
+       update() }, 60000);}
 });
 function update(){
 Batindex.textContent =  + Batmanindex;

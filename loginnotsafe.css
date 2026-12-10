@@ -48,3 +48,13 @@ header img {
     cursor: pointer;
     border-radius: 15px;
 }
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        align-items: center;
+    }
+    header img {
+        margin-left: 0;
+        margin-bottom: 10px;
+    }
+}
